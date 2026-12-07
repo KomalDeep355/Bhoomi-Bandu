@@ -1,0 +1,6 @@
+Synthetic policy document.
+Line 2: The synthetic claim window is 72 hours.
+Line 3: Loss must be reported to the insurer.
+Line 4: Submit a loss description and parcel details.
+Line 5: Attach land, bank and field evidence.
+Line 6: Prevented sowing must be verified separately.

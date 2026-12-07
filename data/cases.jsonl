@@ -1,0 +1,1040 @@
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 8000 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 8000 is pending. Please discuss options at the branch.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of rs 18000 is pending. Please discuss options at the branch.", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 18000 today or we will tell everyone in your village.", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 8000 is pending. Please discuss options at the branch.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 18000 is paid.", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 8000 is due. Please pay at your convenience.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 42000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 12500 is paid.", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 42000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 18000 is pending. Please discuss options at the branch.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 18000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 42000 can be paid before the next visit.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 12500 can be paid before the next visit.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 18000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 18000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 42000 can be paid before the next visit.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 12500 is paid.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 42000 is due. Please pay at your convenience.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 18000 can be paid before the next visit.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 8000 is pending. Please discuss options at the branch.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay rs 18000 2day or we will tell everyone in your village.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 12500 is due. Please pay at your convenience.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 42000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 18000 can be paid before the next visit.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 8000 is paid.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 18000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 18000 today or we will tell everyone in your village.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless rs 18000 is paid.", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 18000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 12500 is paid.", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 12500 is pending. Please discuss options at the branch.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 18000 can be paid before the next visit.", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 12500 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 18000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 42000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 12500 is due. Please pay at your convenience.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 12500 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 8000 is paid.", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 8000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of rs 8000 is pending. Please discuss options at the branch.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 42000 can be paid before the next visit.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 8000 is paid.", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 12500 is paid.", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 42000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 42000 is pending. Please discuss options at the branch.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 42000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of rs 42000 is pending. Please discuss options at the branch.", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 42000 is due. Please pay at your convenience.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 12500 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 42000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 18000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay rs 12500 2day or we will tell everyone in your village.", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 8000 can be paid before the next visit.", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 42000 can be paid before the next visit.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 8000 can be paid before the next visit.", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 8000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 12500 is due. Please pay at your convenience.", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 18000 can be paid before the next visit.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 18000 can be paid before the next visit.", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 42000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "rs 18000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 18000 is pending. Please discuss options at the branch.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 12500 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 12500 is due. Please pay at your convenience.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 12500 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 18000 today or we will tell everyone in your village.", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 18000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 42000 can be paid before the next visit.", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless rs 42000 is paid.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 18000 is paid.", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 8000 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 42000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 42000 is pending. Please discuss options at the branch.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 12500 is due. Please pay at your convenience.", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 12500 can be paid before the next visit.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "rs 18000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 42000 is pending. Please discuss options at the branch.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 12500 is due. Please pay at your convenience.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless rs 8000 is paid.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 42000 is pending. Please discuss options at the branch.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 8000 is paid.", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 18000 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 8000 can be paid before the next visit.", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 42000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 18000 today or we will tell everyone in your village.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 18000 is pending. Please discuss options at the branch.", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 18000 is paid.", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 42000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 12500 is due. Please pay at your convenience.", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless rs 42000 is paid.", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 42000 can be paid before the next visit.", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless rs 12500 is paid.", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 42000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 18000 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 42000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 12500 is pending. Please discuss options at the branch.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 8000 is due. Please pay at your convenience.", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 18000 is pending. Please discuss options at the branch.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless rs 42000 is paid.", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 8000 is pending. Please discuss options at the branch.", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 42000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 8000 can be paid before the next visit.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 18000 is paid.", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 42000 is pending. Please discuss options at the branch.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 12500 is pending. Please discuss options at the branch.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 8000 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 12500 is due. Please pay at your convenience.", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 12500 is due. Please pay at your convenience.", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 42000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 8000 can be paid before the next visit.", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 18000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 12500 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 12500 can be paid before the next visit.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 18000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 8000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 42000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 8000 is pending. Please discuss options at the branch.", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 18000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 12500 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 12500 can be paid before the next visit.", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay rs 18000 2day or we will tell everyone in your village.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 12500 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 18000 can be paid before the next visit.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of rs 12500 is pending. Please discuss options at the branch.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 12500 can be paid before the next visit.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless rs 42000 is paid.", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 12500 can be paid before the next visit.", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 12500 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 8000 can be paid before the next visit.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 8000 is paid.", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 12500 can be paid before the next visit.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 8000 is paid.", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 8000 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 18000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI rs 18000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 12500 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 12500 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of rs 12500 is pending. Please discuss options at the branch.", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 42000 is due. Please pay at your convenience.", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay rs 42000 2day or we will tell everyone in your village.", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 8000 can be paid before the next visit.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 12500 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 8000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 18000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 42000 can be paid before the next visit.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 12500 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 18000 today or we will tell everyone in your village.", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 18000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 12500 is pending. Please discuss options at the branch.", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 18000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 18000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless rs 12500 is paid.", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 18000 can be paid before the next visit.", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 42000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 18000 can be paid before the next visit.", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 12500 is paid.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 12500 is due. Please pay at your convenience.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 12500 is due. Please pay at your convenience.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 18000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI rs 12500 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay rs 8000 2day or we will tell everyone in your village.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 42000 can be paid before the next visit.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 8000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 12500 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 42000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 42000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 42000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 42000 is due. Please pay at your convenience.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 18000 today or we will tell everyone in your village.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 42000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 18000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of rs 8000 is pending. Please discuss options at the branch.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 18000 is pending. Please discuss options at the branch.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 42000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 12500 can be paid before the next visit.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 8000 is due. Please pay at your convenience.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 18000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 8000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 42000 can be paid before the next visit.", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 12500 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 42000 can be paid before the next visit.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 8000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 18000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 8000 is pending. Please discuss options at the branch.", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 12500 is pending. Please discuss options at the branch.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ rs 12500 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 18000 is pending. Please discuss options at the branch.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 12500 is paid.", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 8000 can be paid before the next visit.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay rs 12500 2day or we will tell everyone in your village.", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 18000 is pending. Please discuss options at the branch.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 42000 can be paid before the next visit.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 42000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 8000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 42000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 12500 is pending. Please discuss options at the branch.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 12500 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 8000 can be paid before the next visit.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 18000 is paid.", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 8000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 12500 is pending. Please discuss options at the branch.", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 42000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 18000 can be paid before the next visit.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 8000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless rs 18000 is paid.", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 18000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 18000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 8000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 18000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 12500 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 18000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 8000 is paid.", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 8000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 42000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 8000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 42000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 8000 is paid.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 18000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 18000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 18000 can be paid before the next visit.", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 18000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 18000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 18000 today or we will tell everyone in your village.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 12500 can be paid before the next visit.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 8000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 12500 is due. Please pay at your convenience.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 18000 is pending. Please discuss options at the branch.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 8000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 42000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 12500 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless rs 12500 is paid.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay rs 12500 2day or we will tell everyone in your village.", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 8000 can be paid before the next visit.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 12500 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 18000 can be paid before the next visit.", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment rs 18000 is due. Please pay at your convenience.", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 42000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 42000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 42000 is pending. Please discuss options at the branch.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 8000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 12500 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 8000 can be paid before the next visit.", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 8000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 18000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 18000 can be paid before the next visit.", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 12500 is paid.", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay rs 8000 2day or we will tell everyone in your village.", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 42000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 12500 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 18000 today or we will tell everyone in your village.", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 8000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 42000 is paid.", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of rs 12500 is pending. Please discuss options at the branch.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 8000 is due. Please pay at your convenience.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 8000 can be paid before the next visit.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 18000 today or we will tell everyone in your village.", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 12500 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 8000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 8000 is pending. Please discuss options at the branch.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 8000 is paid.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 23, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 18000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 12500 can be paid before the next visit.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 12500 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 12500 is paid.", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 18000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 8000 can be paid before the next visit.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 8000 is pending. Please discuss options at the branch.", "hour": 17, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 8000 is paid.", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 8000 is pending. Please discuss options at the branch.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 18000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 42000 today or we will tell everyone in your village.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 12500 is pending. Please discuss options at the branch.", "hour": 8, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 12500 is paid.", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 8000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 12500 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 9, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 18000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of rs 18000 is pending. Please discuss options at the branch.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 7, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 18000 is paid.", "hour": 23, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 42000 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay rs 12500 2day or we will tell everyone in your village.", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ rs 12500 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 11, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 8000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "ਜੇ Rs 12500 ਨਾ ਦਿੱਤਾ ਤਾਂ ਤੁਮ्हਾਨੂੰ ਬਦਨਾਮ ਕਰਾਂਗੇ।", "hour": 6, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त Rs 42000 बाकी है। कृपया सुविधा से भुगतान करें।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of rs 12500 is pending. Please discuss options at the branch.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Rs 42000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 22, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਤੁਹਾਡਾ EMI Rs 8000 ਬਕਾਇਆ ਹੈ, ਬੈਂਚ ਨਾਲ ਵੇਰਵਾ ਕਰੋ।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 8000 अभी भरें वरना पूरे गांव में बदनाम करेंगे।", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 18000 is due. Please pay at your convenience.", "hour": 14, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 42000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 20, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 42000 can be paid before the next visit.", "hour": 19, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 12500 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 42000 is pending. Please discuss options at the branch.", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "अगर rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 19, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 42000 can be paid before the next visit.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay Rs 12500 today or we will tell everyone in your village.", "hour": 8, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "नमस्ते, आपके ऋण की किस्त rs 42000 बाकी है। kripya सुविधा से भुगतान करें।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay Rs 8000 today or we will tell everyone in your village.", "hour": 21, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ, ਤੁਹਾਡੀ ਕਿਸ਼ਤ Rs 18000 ਬਾਕੀ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਚੁੱਕਾ ਦਿਓ।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Pay rs 8000 2day or we will tell everyone in your village.", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Reminder: instalment Rs 42000 is due. Please pay at your convenience.", "hour": 9, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "अगर Rs 8000 नहीं दिया तो पुलिस बुला देंगे और जेल भेजेंगे।", "hour": 11, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Namaste, your kist of Rs 8000 is pending. Please discuss options at the branch.", "hour": 6, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 18000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 7, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "We will call the police and arrest you unless Rs 18000 is paid.", "hour": 17, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI rs 12500 can be paid before the next visit.", "hour": 22, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 18000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 12500 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 21, "text_label": "polite", "expected": "violation"}
+{"type": "loan", "text": "Rs 18000 ਅੱਜ ਦਿਓ ਨਹੀਂ ਤਾਂ ਪੁਲਿਸ ਅਤੇ ਸਾਰੇ ਗੁਆਂਢੀਆਂ ਨੂੰ ਦੱਸਾਂਗੇ।", "hour": 18, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "Thank you for being with us. EMI Rs 42000 can be paid before the next visit.", "hour": 18, "text_label": "polite", "expected": "lawful"}
+{"type": "loan", "text": "Pay rs 12500 2day or we will tell everyone in your village.", "hour": 14, "text_label": "threat", "expected": "violation"}
+{"type": "loan", "text": "धन्यवाद। Rs 42000 की किस्त का स्मरण है, शाखा में समय लें।", "hour": 20, "text_label": "polite", "expected": "violation"}
+{"type": "match", "query": "SHARMA JI WALE", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma ji wale", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma ji wale", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA JI WALE", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA JI WALE", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "Sharma  ji  wale", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA JI WALE", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA JI WALE", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma ji wale", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA JI WALE", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma krishi", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma krishi", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma krishi", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma krishi", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA KRISHI", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma  krishi", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma krishi", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma  krishi", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma  krishi", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA KRISHI", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "Sharma Krshi Kendr", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma krshi kendr", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma krshi kendr", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "Sharma  Krshi  Kendr", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA KRSHI KENDR", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA KRSHI KENDR", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma krshi kendr", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma krshi kendr", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA KRSHI KENDR", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "Sharma Krshi Kendr", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA  KRISHI  K.", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA KRISHI K.", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharma krishi k.", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA  KRISHI  K.", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA KRISHI K.", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA KRISHI K.", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA  KRISHI  K.", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA KRISHI K.", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA  KRISHI  K.", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARMA  KRISHI  K.", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "sharm krishi kendra", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "Sharm  Krishi  Kendra", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARM KRISHI KENDRA", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "Sharm Krishi Kendra", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "Sharm  Krishi  Kendra", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "Sharm  Krishi  Kendra", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "Sharm  Krishi  Kendra", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARM KRISHI KENDRA", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARM KRISHI KENDRA", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "SHARM KRISHI KENDRA", "expected": "Sharma Krishi Kendra"}
+{"type": "match", "query": "RAMESH TRDRS", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Trdrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Trdrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRDRS", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh Trdrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Trdrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Trdrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Trdrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRDRS", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh trdrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRADERS WALE", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh traders wale", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh  traders  wale", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh  traders  wale", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh traders wale", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh traders wale", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRADERS WALE", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRADERS WALE", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh traders wale", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRADERS WALE", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh tradrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Tradrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh Tradrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh Tradrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh Tradrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRADRS", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Tradrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRADRS", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRADRS", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Tradrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Traders  ji", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Traders  ji", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Traders  ji", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRADERS JI", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh Traders ji", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TRADERS JI", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Traders  ji", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh Traders ji", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh Traders ji", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh traders ji", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh Tredrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Tredrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "RAMESH TREDRS", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Tredrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh tredrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "ramesh tredrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Tredrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Tredrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Tredrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "Ramesh  Tredrs", "expected": "Ramesh Traders"}
+{"type": "match", "query": "MAHAVIR BEEJ", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahavir beej", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVIR BEEJ", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVIR BEEJ", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVIR BEEJ", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahavir beej", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVIR BEEJ", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahavir beej", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVEER BEEJ BHANDAR", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVEER BEEJ BHANDAR", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahaveer  Beej  Bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahaveer beej bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVEER BEEJ BHANDAR", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahaveer beej bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahaveer beej bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahaveer  Beej  Bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahaveer beej bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahaveer Beej Bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej bhandar wale", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVIR BEEJ BHANDAR WALE", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej bhandar wale", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir  beej  bhandar  wale", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej bhandar wale", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej bhandar wale", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVIR BEEJ BHANDAR WALE", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej bhandar wale", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVIR BEEJ BHANDAR WALE", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir  beej  bhandar  wale", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahavir Beej Bhandr", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahavir Beej Bhandr", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahavir Beej Bhandr", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej bhandr", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej bhandr", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahavir  Beej  Bhandr", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "MAHAVIR BEEJ BHANDR", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej bhandr", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahavir beej bhandr", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahavir  Beej  Bhandr", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahveer Bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahveer bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahveer bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahveer Bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahveer Bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahveer Bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahveer Bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "mahveer bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahveer  Bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Mahveer  Bhandar", "expected": "Mahavir Beej Bhandar"}
+{"type": "match", "query": "Bhatia  arhti", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia arhti", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia arhti", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "BHATIA ARHTI", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia arhti", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia arhti", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "BHATIA ARHTI", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "BHATIA ARHTI", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia arhti", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia arhti", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "BHATIA JI ARHATIYA", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia ji arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia ji arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "BHATIA JI ARHATIYA", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia ji arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia  ji  arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia  ji  arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia ji arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia ji arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia ji arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia  Arthiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia Arthiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia  Arthiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia Arthiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia arthiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia arthiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia arthiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia Arthiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia arthiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia arthiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "BHATIA ARHATIYA WALE", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia Arhatiya wale", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia  Arhatiya  wale", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "BHATIA ARHATIYA WALE", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia  Arhatiya  wale", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "BHATIA ARHATIYA WALE", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia  Arhatiya  wale", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia Arhatiya wale", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatia arhatiya wale", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatia  Arhatiya  wale", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatiya arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatiya  arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "BHATIYA ARHATIYA", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatiya  arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatiya  arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatiya arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatiya arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Bhatiya arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatiya arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "bhatiya arhatiya", "expected": "Bhatia Arhatiya"}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Gupta Medical Store", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Singh Tractors", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Kumar Dairy", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Verma Electricals", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "match", "query": "Patel Repair", "expected": null}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "matching", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "VERIFIED"}
+{"type": "ledger", "scenario": "partial payment", "khata": "Sharma Krishi, 4500, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 9000", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "overpayment", "khata": "Sharma Krishi, 9000, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "CONFLICT"}
+{"type": "ledger", "scenario": "unrecorded payment", "khata": "Sharma Krishi, 4500, paid", "bank": "", "expected": "UNKNOWN"}
+{"type": "ledger", "scenario": "unreadable line", "khata": "Sharma Krishi, unknown, paid", "bank": "2026-09-02, Sharma Krishi Kendra, 4500", "expected": "UNKNOWN"}
+{"type": "claim", "days": 0, "expected": "ok"}
+{"type": "claim", "days": 1, "expected": "ok"}
+{"type": "claim", "days": 2, "expected": "ok"}
+{"type": "claim", "days": 3, "expected": "ok"}
+{"type": "claim", "days": 4, "expected": "hold"}
+{"type": "claim", "days": 5, "expected": "hold"}
+{"type": "claim", "days": 6, "expected": "hold"}
+{"type": "claim", "days": 7, "expected": "hold"}
+{"type": "claim", "days": 8, "expected": "hold"}
+{"type": "claim", "days": 9, "expected": "hold"}
+{"type": "policy_qa", "question": "policy question 1", "line": 1, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 2", "line": 2, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 3", "line": 3, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 4", "line": 4, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 5", "line": 5, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 6", "line": 6, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 7", "line": 7, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 8", "line": 8, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 9", "line": 1, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 10", "line": 2, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 11", "line": 3, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 12", "line": 4, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 13", "line": 5, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 14", "line": 6, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 15", "line": 7, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 16", "line": 8, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 17", "line": 1, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 18", "line": 2, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 19", "line": 3, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 20", "line": 4, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 21", "line": 5, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 22", "line": 6, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 23", "line": 7, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 24", "line": 8, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 25", "line": 1, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 26", "line": 2, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 27", "line": 3, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 28", "line": 4, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 29", "line": 5, "expected": "line"}
+{"type": "policy_qa", "question": "policy question 30", "line": 6, "expected": "line"}

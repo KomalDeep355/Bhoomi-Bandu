@@ -1,0 +1,3 @@
+{"claim_window_hours":{"value":72,"status":"VERIFY","source":"PMFBY localised-calamity intimation window; confirm on pmfby.gov.in"},
+ "recovery_hours":{"start":8,"end":19,"status":"VERIFY","source":"RBI recovery-conduct norms; confirm on rbi.org.in"},
+ "calamity_relief":{"status":"VERIFY","source":"RBI natural-calamity relief directions; confirm current text"}}

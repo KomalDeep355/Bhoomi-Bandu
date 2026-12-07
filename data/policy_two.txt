@@ -1,0 +1,4 @@
+Synthetic relief policy.
+Line 1: Relief eligibility is not established by this app.
+Line 2: Repayment rescheduling requires bank review.
+Line 3: Every rule remains VERIFY until official confirmation.
