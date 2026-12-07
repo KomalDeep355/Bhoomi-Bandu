@@ -18,7 +18,6 @@
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 ### 🔗 Live demo: https://bhoomi-bandu.onrender.com
-### 📖 API docs: `https://YOUR-APP-NAME.onrender.com/docs`
 
 > ⏳ **Heads-up:** The demo is on Render's free tier, the first request after idle can take 30–60 seconds while the service wakes up. The demo uses **synthetic data only**.
 
