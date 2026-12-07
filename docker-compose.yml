@@ -1,0 +1,15 @@
+services:
+  app:
+    build: .
+    ports: ["8002:8000"]
+    environment:
+      SIE_URL: ${SIE_URL:-}
+      SIE_API_KEY: ${SIE_API_KEY:-}
+    volumes: ["./data:/app/data"]
+  sie:
+    image: ghcr.io/superlinked/sie-server:latest-cpu-default
+    profiles: ["local-sie"]
+    ports: ["8003:8000"]
+    volumes: ["sie-cache:/app/.cache/huggingface"]
+volumes:
+  sie-cache:
